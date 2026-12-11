@@ -8,6 +8,7 @@
 <!-- </div> -->
 
 <div align="center">
+  <a><img src="https://img.shields.io/badge/Gentoo%20Linux-33aadd?style=social&logo=gentoo&logoColor=ffffff?logoWidth=60" href="https://www.gentoo.org/"></a>
   <a><img src="https://img.shields.io/badge/Arch%20Linux-33aadd?style=social&logo=archlinux&logoColor=ffffff?logoWidth=60" href="https://www.archlinux.org/"></a>
   <a><img src="https://img.shields.io/badge/i3%20WM-33aadd?style=social&logo=i3&logoColor=ffffff?logoWidth=60"></a>
   <a><img src="https://img.shields.io/badge/Awesome%20WM-33aadd?style=social&logo=awesomeWM&logoColor=ffffff?logoWidth=60"></a>
